@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+    <!-- Vehicle type: standard car -->
+    <vType id="car" accel="2.6" decel="4.5" sigma="0.5"
+           length="5" minGap="2.5" maxSpeed="13.9" color="yellow"/>
+
+    <!-- Route definitions -->
+    <route id="r_WE"   edges="W1_TL1 TL1_TL2 TL2_E1"/>
+    <route id="r_EW"   edges="E1_TL2 TL2_TL1 TL1_W1"/>
+    <route id="r_SN1"  edges="S1_TL1 TL1_TL3 TL3_N1"/>
+    <route id="r_NS1"  edges="N1_TL3 TL3_TL1 TL1_S1"/>
+    <route id="r_SN2"  edges="S2_TL2 TL2_TL4 TL4_N2"/>
+    <route id="r_NS2"  edges="N2_TL4 TL4_TL2 TL2_S2"/>
+    <route id="r_WE2"  edges="W2_TL3 TL3_TL4 TL4_E2"/>
+    <route id="r_EW2"  edges="E2_TL4 TL4_TL3 TL3_W2"/>
+
+    <!-- BASELINE traffic flows -->
+    <!-- Phase 1: Normal flow (0-200s) -->
+    <flow id="f_WE"  type="car" route="r_WE"
+          begin="0" end="500" vehsPerHour="400" departLane="best"/>
+    <flow id="f_EW"  type="car" route="r_EW"
+          begin="0" end="500" vehsPerHour="400" departLane="best"/>
+    <flow id="f_SN1" type="car" route="r_SN1"
+          begin="0" end="500" vehsPerHour="400" departLane="best"/>
+    <flow id="f_NS1" type="car" route="r_NS1"
+          begin="0" end="500" vehsPerHour="400" departLane="best"/>
+
+    <!-- Phase 2: Peak hour spike (200-350s) -->
+    <flow id="f_peak1" type="car" route="r_SN2"
+          begin="200" end="350" vehsPerHour="800" departLane="best"/>
+    <flow id="f_peak2" type="car" route="r_NS2"
+          begin="200" end="350" vehsPerHour="800" departLane="best"/>
+    <flow id="f_peak3" type="car" route="r_WE2"
+          begin="200" end="350" vehsPerHour="600" departLane="best"/>
+    <flow id="f_peak4" type="car" route="r_EW2"
+          begin="200" end="350" vehsPerHour="600" departLane="best"/>
+</routes>

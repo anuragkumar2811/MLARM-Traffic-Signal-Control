@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+
+# Large pkl files
+results/*.pkl
+*.pkl
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# SUMO temp files
+*.xml~

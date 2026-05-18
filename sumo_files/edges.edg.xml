@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges>
+    <!-- Horizontal roads -->
+    <edge id="W1_TL1" from="W1"  to="TL1" numLanes="2" speed="13.9"/>
+    <edge id="TL1_W1" from="TL1" to="W1"  numLanes="2" speed="13.9"/>
+    <edge id="TL1_TL2" from="TL1" to="TL2" numLanes="2" speed="13.9"/>
+    <edge id="TL2_TL1" from="TL2" to="TL1" numLanes="2" speed="13.9"/>
+    <edge id="TL2_E1" from="TL2" to="E1"  numLanes="2" speed="13.9"/>
+    <edge id="E1_TL2" from="E1"  to="TL2" numLanes="2" speed="13.9"/>
+
+    <edge id="W2_TL3" from="W2"  to="TL3" numLanes="2" speed="13.9"/>
+    <edge id="TL3_W2" from="TL3" to="W2"  numLanes="2" speed="13.9"/>
+    <edge id="TL3_TL4" from="TL3" to="TL4" numLanes="2" speed="13.9"/>
+    <edge id="TL4_TL3" from="TL4" to="TL3" numLanes="2" speed="13.9"/>
+    <edge id="TL4_E2" from="TL4" to="E2"  numLanes="2" speed="13.9"/>
+    <edge id="E2_TL4" from="E2"  to="TL4" numLanes="2" speed="13.9"/>
+
+    <!-- Vertical roads -->
+    <edge id="S1_TL1" from="S1"  to="TL1" numLanes="2" speed="13.9"/>
+    <edge id="TL1_S1" from="TL1" to="S1"  numLanes="2" speed="13.9"/>
+    <edge id="TL1_TL3" from="TL1" to="TL3" numLanes="2" speed="13.9"/>
+    <edge id="TL3_TL1" from="TL3" to="TL1" numLanes="2" speed="13.9"/>
+    <edge id="TL3_N1" from="TL3" to="N1"  numLanes="2" speed="13.9"/>
+    <edge id="N1_TL3" from="N1"  to="TL3" numLanes="2" speed="13.9"/>
+
+    <edge id="S2_TL2" from="S2"  to="TL2" numLanes="2" speed="13.9"/>
+    <edge id="TL2_S2" from="TL2" to="S2"  numLanes="2" speed="13.9"/>
+    <edge id="TL2_TL4" from="TL2" to="TL4" numLanes="2" speed="13.9"/>
+    <edge id="TL4_TL2" from="TL4" to="TL2" numLanes="2" speed="13.9"/>
+    <edge id="TL4_N2" from="TL4" to="N2"  numLanes="2" speed="13.9"/>
+    <edge id="N2_TL4" from="N2"  to="TL4" numLanes="2" speed="13.9"/>
+</edges>

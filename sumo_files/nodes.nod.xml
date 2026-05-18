@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nodes>
+    <!-- 4 traffic light intersections in a 2x2 grid -->
+    <node id="TL1" x="0"    y="0"    type="traffic_light"/>
+    <node id="TL2" x="300"  y="0"    type="traffic_light"/>
+    <node id="TL3" x="0"    y="300"  type="traffic_light"/>
+    <node id="TL4" x="300"  y="300"  type="traffic_light"/>
+
+    <!-- Entry / Exit points -->
+    <node id="W1"  x="-200" y="0"    type="dead_end"/>
+    <node id="W2"  x="-200" y="300"  type="dead_end"/>
+    <node id="E1"  x="500"  y="0"    type="dead_end"/>
+    <node id="E2"  x="500"  y="300"  type="dead_end"/>
+    <node id="S1"  x="0"    y="-200" type="dead_end"/>
+    <node id="S2"  x="300"  y="-200" type="dead_end"/>
+    <node id="N1"  x="0"    y="500"  type="dead_end"/>
+    <node id="N2"  x="300"  y="500"  type="dead_end"/>
+</nodes>
