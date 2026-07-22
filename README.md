@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MLARM — Adaptive Reward Mixing in MARL for Traffic Signal Control
 
 ## Project Overview
@@ -53,3 +54,7 @@ MLARM_Project/
 Olusanya et al. (2025) — Multi-agent reinforcement learning framework
 for autonomous traffic signal control in smart cities.
 DOI: 10.3389/fmech.2025.1650918
+=======
+# MLARM-Traffic-Signal-Control
+Adaptive Reward Mixing in MARL for Traffic Signal Control
+>>>>>>> d73acea960325b0fb4d79ac7a67c2fe1d3b57ce2
